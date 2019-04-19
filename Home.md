@@ -1,0 +1,1 @@
+Welcome to the wiki for the Creo Minecraft Launcher. This wiki currently serves as documentation for how the launcher will work in the future. This is to aid the development of the launcher and ensure all features are implemented in a user-friendly manner.
